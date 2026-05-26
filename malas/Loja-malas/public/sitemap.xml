@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  
+  <!-- PAGINAS PRINCIPAIS -->
+  <url>
+    <loc>https://sofisticadamoda.com.br/</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+  </url>
+  
+  <url>
+    <loc>https://sofisticadamoda.com.br/catalogo</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- PAGINA SHOPEE -->
+  <url>
+    <loc>https://sofisticadamoda.com.br/shopee-produtos</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <!-- CATEGORIAS SHOPEE -->
+  <url>
+    <loc>https://sofisticadamoda.com.br/shopee-produtos?category=bolsas</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://sofisticadamoda.com.br/shopee-produtos?category=tenis-masculinos</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://sofisticadamoda.com.br/shopee-produtos?category=sandalias</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://sofisticadamoda.com.br/shopee-produtos?category=tenis-femininos</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- CATEGORIAS DO CATALOGO -->
+  <url>
+    <loc>https://sofisticadamoda.com.br/catalogo?category=Moda%20Praia</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://sofisticadamoda.com.br/catalogo?category=Esportivo</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+  
+  <url>
+    <loc>https://sofisticadamoda.com.br/catalogo?category=Vestuario</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- FILTROS POR GENERO -->
+  <url>
+    <loc>https://sofisticadamoda.com.br/catalogo?gender=feminino</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://sofisticadamoda.com.br/catalogo?gender=masculino</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://sofisticadamoda.com.br/catalogo?category=Vestuario&amp;gender=feminino</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- COMBINACOES UNICAS -->
+  <url>
+    <loc>https://sofisticadamoda.com.br/catalogo?category=Esportivo&amp;gender=masculino</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  
+  <url>
+    <loc>https://sofisticadamoda.com.br/catalogo?category=Esportivo&amp;gender=feminino</loc>
+    <lastmod>2026-05-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- PAGINAS INSTITUCIONAIS -->
+  <url>
+    <loc>https://sofisticadamoda.com.br/politicas</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  
+  <url>
+    <loc>https://sofisticadamoda.com.br/about</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  
+  <url>
+    <loc>https://sofisticadamoda.com.br/termos-de-uso</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+
+  <!-- PAGINAS DE AUTENTICACAO -->
+  <url>
+    <loc>https://sofisticadamoda.com.br/login</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  
+  <url>
+    <loc>https://sofisticadamoda.com.br/register</loc>
+    <lastmod>2026-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+</urlset>

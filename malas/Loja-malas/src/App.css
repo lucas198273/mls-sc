@@ -1,0 +1,151 @@
+/* === Estilos globais CORRIGIDOS === */
+#root {
+  width: 100%;
+  margin: 0;
+  text-size-adjust: 100%;
+  overflow-x: hidden;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+body {
+  overflow-x: hidden;
+  width: 100%;
+  position: relative;
+  background-color: #FAF7F6;
+}
+
+/* Só isso - sem interferir nos ícones */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* === Animações personalizadas === */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.1s ease-in-out;
+}
+
+@keyframes float {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+  100% { transform: translateY(0); }
+}
+
+.float {
+  animation: float 1.0s ease-in-out infinite;
+}
+
+.animate-float {
+  animation: float 3.5s ease-in-out infinite;
+}
+
+/* === Estilos base com Tailwind === */
+@layer base {
+  html,
+  :host {
+    text-size-adjust: 100%;
+  }
+}
+
+@layer utilities {
+  .no-font-boost {
+    max-height: 1000000px;
+  }
+}
+
+/* Evita que o Chrome Android aplique zoom forçado em fontes pequenas */
+.no-font-boost {
+  max-height: 1000000px;
+  font-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+/* ================================
+   FLYERS CAROUSEL (GLOBAL)
+   Escopo: #flyers
+================================ */
+
+/* Scroll horizontal suave */
+#flyers [data-aos] {
+  will-change: transform, opacity;
+}
+
+/* Esconde scrollbar (Chrome, Edge, Safari) */
+#flyers .scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* ================================
+   BOTÕES DE NAVEGAÇÃO
+================================ */
+
+/* Hover desktop */
+@media (hover: hover) {
+  #flyers .flyer-nav-btn:hover {
+    transform: scale(1.08);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  }
+}
+
+/* Active mobile */
+#flyers .flyer-nav-btn:active {
+  transform: scale(0.95);
+}
+
+/* Ícone dourado */
+#flyers .flyer-nav-btn svg {
+  color: #d4af37;
+}
+
+/* ================================
+   RESPONSIVIDADE
+================================ */
+
+/* Ajustes mobile */
+@media (max-width: 768px) {
+  #flyers {
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+  }
+
+  #flyers .flyer-card {
+    border-radius: 1.25rem;
+  }
+}
+
+/* ================================
+   CORREÇÃO ZOOM - SEM AFETAR ÍCONES
+================================ */
+
+/* Header fixo com comportamento correto no zoom */
+header {
+  width: 100%;
+  left: 0;
+  right: 0;
+}
+
+/* Garante que o conteúdo não estoure */
+header .max-w-7xl {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Para telas muito pequenas, ajusta padding */
+@media (max-width: 480px) {
+  header .px-4 {
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+  }
+}

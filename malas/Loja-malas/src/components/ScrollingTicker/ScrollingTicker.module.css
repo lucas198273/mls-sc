@@ -1,0 +1,85 @@
+.tickerSection {
+  width: 100%;
+  overflow: hidden;
+  background-color: #ffffff; /* azul escuro corporativo */
+  color: #0b2c4a;
+  font-weight: 500;
+  padding: 0.9rem 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.tickerInner {
+  display: flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.tickerTrack {
+  display: flex;
+  align-items: center;
+  will-change: transform;
+}
+
+.phrase {
+  display: inline-flex;
+  align-items: center;
+  padding: 0 1.8rem; /* reduzido para desktop – cards menores */
+  flex-shrink: 0;
+  font-size: 1rem; /* tamanho base menor e elegante */
+}
+
+.separator {
+  color: #fb923c; /* laranja destaque */
+  margin: 0 1rem;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+/* Responsividade */
+@media (min-width: 1025px) {
+  .tickerSection {
+    font-size: 1rem;
+    padding: 1rem 0;
+  }
+  .phrase {
+    padding: 0 2rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .tickerSection {
+    font-size: 0.95rem;
+    padding: 0.8rem 0;
+  }
+  .phrase {
+    padding: 0 1.5rem;
+  }
+  .separator {
+    margin: 0 0.8rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .tickerSection {
+    font-size: 0.9rem;
+    padding: 0.7rem 0;
+  }
+  .phrase {
+    padding: 0 1.2rem;
+  }
+  .separator {
+    margin: 0 0.7rem;
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .tickerSection {
+    font-size: 0.85rem;
+  }
+  .phrase {
+    padding: 0 1rem;
+  }
+}

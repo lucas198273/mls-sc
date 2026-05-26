@@ -1,0 +1,9 @@
+# https://www.sofisticadamoda.com.br/robots.txt
+User-agent: *
+Allow: /
+Sitemap: https://sofisticadamoda.com.br/sitemap.xml
+Disallow: /carrinho
+Disallow: /login
+Disallow: /register
+Disallow: /checkout
+Disallow: /api/
